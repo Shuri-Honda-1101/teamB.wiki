@@ -9,6 +9,7 @@
 1. `git push origin HEAD` (もしくは`git push origin [作業しているブランチ名]`)
 1. GitHub上でPullRequestを行う
 1. PullRequest内で作業したissueを`close #<作業したissueの番号>`という形で記述する
+1. 作業した内容を記述する
 1. PullRequest完了
 
 ## マージ済みブランチの処理
