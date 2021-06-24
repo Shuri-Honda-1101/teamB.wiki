@@ -6,6 +6,7 @@
 1. コードを書く
 1. `git add .`
 1. `git commit -m "[今回の作業内容]"`
+1. `git pull origin develop`
 1. `git push origin HEAD` (もしくは`git push origin [作業しているブランチ名]`)
 1. GitHub上でPullRequestを行う
 1. PullRequest内で作業したissueを`close #<作業したissueの番号>`という形で記述する
