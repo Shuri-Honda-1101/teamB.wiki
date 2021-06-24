@@ -1,3 +1,16 @@
+## タスクを開始する時
+1. Projectsのタスクカードを「進行中」に移動
+1. `git checkout develop` (既にdevelopブランチにいる場合は不要）
+1. `git pull origin develop` (`git pull`も可)
+1. `git checkout -b feature/[作業する内容 or #<作業するissueの番号>`
+1. コードを書く
+1. `git add .`
+1. `git commit -m "[今回の作業内容]"`
+1. `git push origin HEAD` (もしくは`git push origin [作業しているブランチ名]`)
+1. GitHub上でPullRequestを行う
+1. PullRequest内で作業したissueを`close #<作業したissueの番号>`という形で記述する
+1. PullRequest完了
+
 ## マージ済みブランチの処理
 プルリク→マージした後は、定期的にブランチを削除して下さい。
 - リモートリポジトリ -
@@ -8,9 +21,6 @@ git checkout develop
 git branch | xargs git branch -d
 ```
 -dをつけることで、マージ済みのブランチのみ削除できます。
-
-## タスク進行時
-タスク進行時はProjectsのタスクカードを「進行中」に移動して下さい。
 
 ## パッケージマネージャー
 本プロジェクトでは`yarn`で統一をお願いします。
